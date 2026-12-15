@@ -1,0 +1,21 @@
+html, body, #root { margin: 0; height: 100%; background: #050205; overflow: hidden; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #f8e9ef; }
+canvas { display: block; touch-action: none; }
+
+@keyframes pulseBar {
+  0%, 100% { transform: scaleY(0.35); opacity: 0.65; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+.bgm-bar {
+  display: inline-block;
+  width: 2.5px;
+  height: 12px;
+  border-radius: 2px;
+  background: #f594b1;
+  transform-origin: bottom;
+  animation: pulseBar 0.9s ease-in-out infinite;
+}
+
+.hud-scroll::-webkit-scrollbar { width: 5px; }
+.hud-scroll::-webkit-scrollbar-thumb { background: rgba(245, 148, 177, 0.3); border-radius: 4px; }
+
